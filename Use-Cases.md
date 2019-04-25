@@ -1,5 +1,7 @@
 # Professor Use Cases
 * **knowledge**: Multiple choice questions to check whether the students understood everything.
+* **feedback**: Students can give a rating of the lecture(some points)
+* **attendance**: Counting Students roughtly to copy number of paper(statistic).
 
 # Student Use Cases
 * **pause**: If the a student can't follow anymore, he/she can signal that he/she lost the thread.
