@@ -1,3 +1,8 @@
 # Professor Use Cases
+* **knowledge**: Multiple choice questions to check whether the students understood everything.
 
 # Student Use Cases
+* **pause**: If the a student can't follow anymore, he/she can signal that he/she lost the thread.
+* **Nearby/Group chat**: All students in a course/lecture can text each other.
+* **Questions to professor**: A student can ask the professor questions anonymously and the professor can answer it after or during the lecture.
+* **Old Lectures**: A student can view old lectures where he/she participated.
