@@ -7,3 +7,21 @@
 * Lecture-Feedback: a Ratesystem to give the professor some anonymous feedback about quality of lecture
 * Small picture share folder (Screens of slices of lecture)
 
+Ideas for other apps:
+
+* Student Tinder (changed to learning Groups in ILA)
+* Queue check for nearbay restaurants
+
+* Student Chat within the same room (changed to Chatroom/Forum for Lecture)
+* Mensa App: Show  how busy the mensa is atm and the que length(measured in waiting time). Also show the available food (differs from the online food because sold or unlisted) Give Feedback for Meals
+
+* Room finder (with indoor navigation)
+* Book exchange Plattform
+
+* Digital lecture note exchange (can be done via ILA Chat/Forum/Learning Groups)
+* Check available Car/Bike-Sharing vehicles around the university
+
+* Library App for Opac (location based?)
+* Book Tinder based on visited Lectures / Assignments
+
+
