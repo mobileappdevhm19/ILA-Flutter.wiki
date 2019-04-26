@@ -9,4 +9,3 @@
 * - **Nearby/Group chat**: All students in a course/lecture can text each other.
 * 4 **Questions to professor**: A student can ask the professor questions anonymously and the professor can answer it after or during the lecture.
 * **Old Lectures**: A student can view old lectures where he/she participated.
-* **Old Questions**: A student can view old questions with the correct answers to review for exams.
