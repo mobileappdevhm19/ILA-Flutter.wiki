@@ -7,6 +7,6 @@
 ![Loading Page](https://github.com/mobileappdevhm19/ILA-Flutter/blob/horizontal_proto/ILA%20Horizontal%20Prototype/LoadingScreen.PNG)
 ![Login Screen](https://github.com/mobileappdevhm19/ILA-Flutter/blob/horizontal_proto/ILA%20Horizontal%20Prototype/LoginScreen.PNG)
 ![Settings](https://github.com/mobileappdevhm19/ILA-Flutter/blob/horizontal_proto/ILA%20Horizontal%20Prototype/Settings.PNG)
-
+![Horizontal Prototype](https://github.com/mobileappdevhm19/ILA-Flutter/blob/horizontal_proto/ILA%20Horizontal%20Prototype/Horizontal%20Prototype.vp)
 
  
