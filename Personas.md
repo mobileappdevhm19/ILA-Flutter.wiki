@@ -17,7 +17,7 @@ Summary:
 Samantha is a Junior at Columbia University and uses ILA during lecture to make sure that she is following lecture. 
 She is not technologically advanced, and only uses technology for classes, communication, and some research.
 Samantha wants to make sure that she understands what is happening during lecture and is progressing along with the class.
-Samantha is a studious person, and the class involves lots of reading and a deep understanding of history. She enjoys participating and testing her knowledge by answering her professor’s questions, but she also does not like speaking in front of the entire class.
+Samantha is a studious person, and the class involves lots of reading and a deep understanding of history. She enjoys participating and testing her knowledge by answering her professor’s questions, but she also does not like speaking in front of the entire class. ILA offers her the ability to not only answer the professor's questions in a low stress environment, but also ask the professor questions without embarrassing herself.
 Samantha reviews her notes after each lecture, but often forgets some of the questions that the professor asked. Using the ILA she is able to remember what questions were asked and what her through process was when she was answering the question.
 
 
