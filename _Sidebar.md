@@ -1,7 +1,7 @@
 **User Documentation** 
 
 **Professor**
-* [Courses Overview](https://github.com/mobileappdevhm19/ILA-Flutter/wiki/MyCourses)  
+* [Courses Overview](https://github.com/mobileappdevhm19/ILA-Flutter/wiki/CourseOverviewP)  
 * [Course Details](https://github.com/mobileappdevhm19/ILA-Flutter/wiki/CourseDetails)
 * [Lecture Overview](https://github.com/mobileappdevhm19/ILA-Flutter/wiki/LectureOverviewP)
 * [Lecture Details](https://github.com/mobileappdevhm19/ILA-Flutter/wiki/LectureDetails)
