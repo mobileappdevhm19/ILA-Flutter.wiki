@@ -4,5 +4,5 @@ Here you can see an overview of your courses
 
 
 <p align="center">
-  <img src="https://github.com/mobileappdevhm19/ILA-Flutter/wiki/images/MainScreen.png" width="256" title="Github Logo">
+  <img src="https://github.com/mobileappdevhm19/ILA-Flutter/wiki/images/MainScreen.png" width="256">
 </p>
