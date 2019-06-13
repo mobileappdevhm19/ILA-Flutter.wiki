@@ -1,7 +1,7 @@
-* News
+* News:
 Here you can see all news from this course.
 
-* Lectures
+* Lectures:
 Here you find all the lectures from this course.
 
 
