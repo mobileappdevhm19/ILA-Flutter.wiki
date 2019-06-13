@@ -3,5 +3,5 @@ You can read the data policy.
 
 
 <p align="center">
-  <img src="https://github.com/mobileappdevhm19/ILA-Flutter/wiki/images/Settings.png" width="256" title="Github Logo">
+  <img src="https://github.com/mobileappdevhm19/ILA-Flutter/wiki/images/Settings.png" width="256">
 </p>
