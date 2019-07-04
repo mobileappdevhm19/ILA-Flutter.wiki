@@ -5,7 +5,7 @@
 * [[Strengths and Weaknesses]]
 * [[Horizontal Prototype]]
 * [[Personas]]
-* [[Current Classes]]
+* [[Current Courses]]
 
 # Process
 * [[Git Workflow]]
